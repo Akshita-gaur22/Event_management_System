@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background: #f0f5f4;
+    color: #203331;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0 0 24px;
+    text-align: center;
+}
+
+section {
+    margin-bottom: 16px;
+    padding: 20px;
+    border: 1px solid #d3e0dd;
+    border-radius: 10px;
+    background: white;
+}
+
+h2 {
+    margin: 0 0 16px;
+}
+
+form {
+    display: grid;
+    gap: 16px;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input, button {
+    font: inherit;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    min-height: 42px;
+    border: 1px solid #aebfbb;
+}
+
+button {
+    border: 0;
+    background: #17675c;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #104d45;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-top: 1px solid #d3e0dd;
+}
+
+li div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+li p {
+    margin: 4px 0 0;
+}
+
+li button {
+    background: #8d352e;
+}
+
+li button:hover {
+    background: #702820;
+}
